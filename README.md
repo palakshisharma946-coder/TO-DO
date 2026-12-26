@@ -1,3 +1,5 @@
+## 🚀 Live Demo
+[Open the app] https://toooooooo.netlify.app/
 # SmartTodo
 
 A modern, minimal productivity dashboard for managing daily tasks, built with **React**, **Vite**, **Tailwind CSS v4**, and **Lucide Icons**.
